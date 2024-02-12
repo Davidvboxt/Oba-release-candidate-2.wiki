@@ -6,6 +6,8 @@
 
 Er hoeft geen aandacht worden bestaat aan de light house test. De performance en accessibility zijn namelijk goed gekeurd. 
 
+<img width="623" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/993c0557-dedc-478c-b30a-0ac6f82caf5f">
+
 ### 2. Testen op responsiveness
 
 * Is het toegankelijk op elke scherm grootte?

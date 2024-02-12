@@ -52,6 +52,12 @@ Er zijn 5 errors getoond waar aandacht voor nodig is om dat te kunnen verbeteren
 
 ## User story's - Agency projectboard
 
+> Link: https://github.com/orgs/fdnd-agency/projects/5/views/6
+
+## 1. Welke user story's zijn al klaar?
+## 2. Wat zijn de user story's zijn nog niet klaar die de meeste aandacht nodig hebben?
+## 3. Voor welke user story's heb ik genoeg tijd voor tot de deadline van 27 februari?
+
 ## Projectboard - Oba release candidate
 
 

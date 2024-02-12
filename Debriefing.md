@@ -65,6 +65,9 @@ Er zijn 5 errors getoond waar aandacht voor nodig is om dat te kunnen verbeteren
 > Link: https://github.com/users/Trisjan/projects/14/views/1
 
 1. Zijn er taken die ik moet overnemen, zo ja, welke?
+2. Welke taken die nog niet klaar zijn hebben de meeste aandacht nodig?
+3. Voor welke taken heb ik genoeg tijd voor de deadline van 27 februari? 
+
 
 
 

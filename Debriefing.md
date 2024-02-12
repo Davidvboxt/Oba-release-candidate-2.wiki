@@ -3,19 +3,16 @@
 ## Testen op Bugs
 
 ### lighthouse test
-> Testen
 
 * Performance 
 
 * Accessibility
 
 ### Testen op responsiveness
-> Testen
 
 * Is het toegankelijk op elke scherm grootte?
 
 ### A11y Test
-> Testen
 
 * Inhoud
 

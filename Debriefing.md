@@ -4,7 +4,7 @@
 
 ### lighthouse test
 
-Al getest en het blijkt dat daar geen aandachtpunten in zitten.
+Er hoeft geen aandacht worden bestaat aan de light house test. De performance en accessibility zijn namelijk goed gekeurd. 
 
 ### Testen op responsiveness
 

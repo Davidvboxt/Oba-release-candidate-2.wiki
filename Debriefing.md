@@ -4,9 +4,7 @@
 
 ### lighthouse test
 
-* Performance 
-
-* Accessibility
+Al getest en het blijkt dat daar geen aandachtpunten in zitten.
 
 ### Testen op responsiveness
 

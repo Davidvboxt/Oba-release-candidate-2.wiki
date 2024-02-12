@@ -12,6 +12,8 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 
 ### 3. A11y Test
 
+> Link: https://www.a11yproject.com/checklist/
+
 * Inhoud
 
 * Globale code

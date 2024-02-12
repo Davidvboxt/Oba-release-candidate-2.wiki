@@ -34,7 +34,7 @@ Door een weekplanning te maken krijg ik een overzicht van alles wat ik moet doen
 
 Om de website live te zetten heb ik netlify gebruikt. Om de api keys werkend te maken heb ik environment variables toegevoegd aan de site.
 
-
+<img width="1037" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/7e4a1e62-65dc-42ec-aef4-9c11cb63c788">
 
 ## Project analyseren 
 

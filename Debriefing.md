@@ -2,7 +2,7 @@
 
 ## Testen op Bugs
 
-### 1. lighthouse test
+### 1. Lighthouse test
 
 Er hoeft geen aandacht worden bestaat aan de light house test. De performance en accessibility zijn namelijk goed gekeurd. 
 

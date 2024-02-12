@@ -62,5 +62,11 @@ Er zijn 5 errors getoond waar aandacht voor nodig is om dat te kunnen verbeteren
 
 ## Projectboard - Oba release candidate
 
+> Link: https://github.com/users/Trisjan/projects/14/views/1
+
+1. Zijn er taken die ik moet overnemen, zo ja, welke?
+
+
+
 
 

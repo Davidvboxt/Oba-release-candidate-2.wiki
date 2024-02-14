@@ -74,7 +74,9 @@ Er zijn 5 errors getoond waar aandacht voor nodig is om dat te kunnen verbeteren
 ### Afspraak 
 
 donderdag de 15de half 5 tot 5 online
+
 maandag 19de online half tot 10
+
 donderdag de 22ste 2 tot 5
 
 

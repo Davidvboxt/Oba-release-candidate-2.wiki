@@ -73,7 +73,7 @@ Er zijn 5 errors getoond waar aandacht voor nodig is om dat te kunnen verbeteren
 
 ### Afspraak 
 
-donderdag 15de online: 16:30 - 17:00
+Donderdag 15de online: 16:30 - 17:00
 
 Maandag 19de online: 09:30 - 10:00
 

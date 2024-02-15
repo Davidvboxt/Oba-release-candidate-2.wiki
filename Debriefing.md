@@ -77,6 +77,8 @@ Donderdag 15de (online): 16:30 - 17:00
 
 Maandag 19de (online): 09:30 - 10:00
 
+Woensdag 21 februari (online): 12:00 - 12:15
+
 Donderdag 22ste (op kantoor): 14:00 - 17:00 
 
 

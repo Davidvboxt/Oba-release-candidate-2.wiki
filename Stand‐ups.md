@@ -20,11 +20,17 @@
 ### Maandag
 >12-2
 
+Vandaag vertelde ik dat ik me zou voorbereiden op de debriefing die ik later op de dag heb en alvast het project zou opzetten en downloaden. De debriefing vind plaats in het kantoor van de Oba dus vertelde ik aan mijn groepje dat ik eerder weg bent.
+
 ### Dinsdag
 >13-2
 
+Vandaag vertelde ik hoe het gesprek met de opdrachtgever gister ging en dat ik alle feedback die ik toen heb gekregen verwerkt heb in de projectboard. Vandaag ga ik beginnen met het analyseren van de website, lighthouse test en Validator test.
+
 ### Woensdag 
 >14-2
+
+Ik heb vandaag verteld dat ik klaar was met het analyseren van de website en testen en dat ik vandaag zou beginnen met de a11y test.
 
 ### Donderdag
 >15-2

@@ -29,8 +29,12 @@
 ### Donderdag
 >15-2
 
+Vandaag vertelde ik dat ik klaar was met de a11y test en dat ik bezig zou zijn met het verzinnen, ontwerpen en bouwen van een carrousel.
+
 ### Vrijdag
 >16-2
+
+Vandaag vertelde ik dat ik de carrousel af heb gemaakt en dat ik verder ging met de feedback van de opdrachtgever. Ook vertelde ik hoe de stand up ging de vorige dag met de opdrachtgever. 
 
 ## Week 3
 

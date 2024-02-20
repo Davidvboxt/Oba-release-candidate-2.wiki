@@ -13,6 +13,11 @@ Er wordt aangegeven dat een div niet past in de button. Om dit te verbeteren heb
 
 Er wordt gezegd dat een idv niet in een label element past. Alleen als ik kijk naar voorbeelden hoe anderen dat doen zie ik dat zij ook div's in een label gebruiken, dus misschien kan ik dit door de vingers kijken.
 
+3. 
+<img width="505" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/5f93109f-a581-4499-b428-2ade5763f66f">
+
+Omdat de form waar ze hierover hebben statisch is en geen functie heeft is het niet belangrijk om een action mee te geven met de form element.
+
 
 ## Light house
 > 

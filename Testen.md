@@ -11,13 +11,17 @@ Er wordt aangegeven dat een div niet past in de button. Om dit te verbeteren heb
 2. 
 <img width="738" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/4f5eaa2b-0039-45b8-b931-fd748e1dd044">
 
-Er wordt gezegd dat een idv niet in een label element past. Alleen als ik kijk naar voorbeelden hoe anderen dat doen zie ik dat zij ook div's in een label gebruiken, dus misschien kan ik dit door de vingers kijken.
+Er wordt gezegd dat een div niet in een label element past. Alleen als ik kijk naar voorbeelden hoe anderen dat doen zie ik dat zij ook div's in een label gebruiken, dus misschien kan ik dit door de vingers kijken.
 
 3. 
 <img width="505" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/5f93109f-a581-4499-b428-2ade5763f66f">
 
 Omdat de form waar ze hierover hebben statisch is en geen functie heeft is het niet belangrijk om een action mee te geven met de form element.
 
+4. 
+<img width="656" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/60f807cb-6e5e-42e6-bea4-cad27ae5559c">
+
+De validator vind het niet fijn als je een procent breedte meegeef in de img element. Daarom heb ik de img een class gegeven en daar de width styling meegegeven.
 
 ## Light house
 > 

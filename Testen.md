@@ -8,6 +8,11 @@
 
 Er wordt aangegeven dat een div niet past in de button. Om dit te verbeteren heb ik de div en button element met elkaar omgewisseld en de styling daarvoor aangepast.
 
+2. 
+<img width="738" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/4f5eaa2b-0039-45b8-b931-fd748e1dd044">
+
+Er wordt gezegd dat een idv niet in een label element past. Alleen als ik kijk naar voorbeelden hoe anderen dat doen zie ik dat zij ook div's in een label gebruiken, dus misschien kan ik dit door de vingers kijken.
+
 
 ## Light house
 > 

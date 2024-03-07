@@ -81,14 +81,22 @@ Vandaag vertelde ik dat ik de carrousel af heb gemaakt en dat ik verder ging met
 ### Maandag
 >4-3
 
+Ik heb verteld dat ik in de vakantie bezig was met de carrousel en dat ik me vandaag zou focussen op een nieuew weekplanning maken en bezig zou zijn met een thema switcher.
+
 ### Dinsdag
 >5-3
+
+Vandaag heb ik verteld dat de backend van de thema switcher af is en dat ik me nu ga focussen op de frontend daarvan. Mocht ik nog tijd over hebben kijk ik naar de taken die ik voor de volgende dag gepland heb staan.
 
 ### Woensdag 
 >6-3
 
+Geen stand-up gedaan
+
 ### Donderdag
 >7-3
+
+Vandaag heb ik verteld dat ik klaar ben met de thema switcher en dat ik vandaag bezig zal zijn om erover te documenteren. Naast dat ga ik de website vandaag nog PE maken door de componenten weg te halen als Javascript uit staat.
 
 ### Vrijdag
 >8-3

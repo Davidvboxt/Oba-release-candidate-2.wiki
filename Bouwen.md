@@ -43,6 +43,9 @@ Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de funct
 ```
 
 ### Css
+
+Dit zorgt ervoor dat de foto's naast elkaar gaan staan.
+
 ``` css
 
 	.carrousel-a {
@@ -51,6 +54,9 @@ Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de funct
 	}
 
 ```
+
+Dit zorgt ervoor dat je kan scrollen door de foto's met je muis. Dit is de core van dit component.
+
 ``` css
 	.carrousel-a {
 		overflow: auto;
@@ -58,13 +64,21 @@ Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de funct
 	}
 ```
 
+Dit voegt de scroll snap functie toe. Dit zorgt ervoor dat het altijd naar een foto snapt als je er doorheen scrollt.
+
+``` css
 	.carrousel-a {
 		scroll-snap-type: x mandatory;
 	}
+```
 
+Dit zorgt ervoor dat je de scrollbar niet ziet. Dit maakt het wat cleaner qua uiterlijk.
+
+``` css
 	.carrousel-a {
 		scrollbar-width: none;
 	}
+```
 
 ## Progressive enhancement
 

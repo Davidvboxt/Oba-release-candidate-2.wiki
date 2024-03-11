@@ -44,6 +44,8 @@ Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de funct
 
 Hierin vertel ik doormiddel van javascript dat als de onMout (javascript) niet werkt dat je een class moet toevoegen een een bepaalde component. Deze componenten zijn dus javascript gerichten componenten. De class zegt vervolgens dat het display none krijgt. Dit zorgt er dus voor dat als de javascript uit staat of niet werk al mijn componenten dat javascript gericht is onderwater gaat en niet gezien kan worden door de bezoeker. 
 
+Ik gebruik dit bij de zoekbalk, de pijltjes van de carrousels en de thema switcher.
+
 ``` js
 
 		// PE Zet iets uit wanner Javascript niet werkt

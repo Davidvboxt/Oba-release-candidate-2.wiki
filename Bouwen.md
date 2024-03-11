@@ -153,7 +153,7 @@ Een tweede click event listener wordt toegevoegd aan het toggle-element. Wanneer
 
 ```
 
-## CSS
+### CSS
 
 Hier vertel ik dat de class "dark" die kleuren in de thema van de website veranderd. De thema kleur wordt rood, de thema achtergrondslkeur wordt licht grijs en de thema kleur van de buttons worden zwart.
 

@@ -44,7 +44,7 @@ Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de funct
 
 ```
 
-### Css
+### CSS
 
 Dit zorgt ervoor dat de foto's naast elkaar gaan staan.
 
@@ -157,7 +157,7 @@ Een tweede click event listener wordt toegevoegd aan het toggle-element. Wanneer
 
 Hier vertel ik dat de class "dark" die kleuren in de thema van de website veranderd. De thema kleur wordt rood, de thema achtergrondslkeur wordt licht grijs en de thema kleur van de buttons worden zwart.
 
-``` css
+``` CSS
 .dark{
 	--primary-accent-color: #ff0000;
 	--primary-background-color: #F0F0F0;

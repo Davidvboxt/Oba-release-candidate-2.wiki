@@ -1,5 +1,7 @@
 ## Carrousel
 
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/304189a6-5758-4b32-831b-8e72abbbd325)
+
 ### Javascript
 
 Hier maak ik van de aantal carrousels die ik wil maken een Array. in de array geef ik de carrousels een id en classes. 

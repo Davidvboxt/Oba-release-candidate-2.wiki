@@ -8,12 +8,16 @@
 			{ id: 3, selector: '#voorbeeld-3 .carrousel-a' },
 			{ id: 4, selector: '#voorbeeld-4 .carrousel-a' }
 		];
-
+```
+``` js
 		// Loop through each slider
 		sliders.forEach((slider) => {
 			const prevButton = document.getElementById(`button-prev-${slider.id}`);
 			const nextButton = document.getElementById(`button-next-${slider.id}`);
 			const el = document.querySelector(slider.selector);
+
+```
+``` js
 
 			// Add event listeners to prev and next buttons
 			prevButton.addEventListener('click', () => {
@@ -25,6 +29,9 @@
 			});
 		});
 
+```
+``` js
+
 		// PE Zet iets uit wanner Javascript niet werkt
 		// Define array of class names
 		const classNames = ['.disable-js', '.disable-js-2', '.disable-js-3', '.disable-js-4'];
@@ -35,6 +42,6 @@
 			icon?.classList.toggle(className.slice(1)); // Toggle class removing the dot
 		});
 	});
-
 ```
+``` js
 ## Thema switch

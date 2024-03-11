@@ -1,5 +1,7 @@
 ## Carrousel
 
+### Javascript
+
 Hier maak ik van de aantal carrousels die ik wil maken een Array. in de array geef ik de carrousels een id en classes. 
 
 ``` js
@@ -40,6 +42,32 @@ Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de funct
 
 ```
 
+### Css
+``` css
+
+	.carrousel-a {
+		display: flex;
+		gap: 15px;
+	}
+
+```
+``` css
+	.carrousel-a {
+		overflow: auto;
+		scroll-behavior: smooth;
+	}
+```
+
+	.carrousel-a {
+		scroll-snap-type: x mandatory;
+	}
+
+	.carrousel-a {
+		scrollbar-width: none;
+	}
+
+
+```
 ## Progressive enhancement
 
 Hierin vertel ik doormiddel van javascript dat als de onMout (javascript) niet werkt dat je een class moet toevoegen een een bepaalde component. Deze componenten zijn dus javascript gerichten componenten. De class zegt vervolgens dat het display none krijgt. Dit zorgt er dus voor dat als de javascript uit staat of niet werk al mijn componenten dat javascript gericht is onderwater gaat en niet gezien kan worden door de bezoeker. 

@@ -105,3 +105,50 @@ Ik gebruik dit bij de zoekbalk, de pijltjes van de carrousels en de thema switch
 ## Thema switch
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/22a6903d-33ec-4f84-a779-7501575f6b4e)
+
+### Javascript
+
+
+
+``` js
+		// Thema switch
+		const body = document.querySelector('body'),
+			toggle = document.querySelector('.toggle');
+```
+
+Hier wordt geprobeerd de huidige modus ("mode") uit de lokale opslag (localStorage) te halen en opgeslagen in de variabele getMode.
+
+``` js
+		let getMode = localStorage.getItem('mode');
+```
+
+Als er een modus is gevonden in de lokale opslag en deze gelijk is aan "dark", dan wordt de klasse "dark" toegevoegd aan het body-element en wordt de klasse "active" toegevoegd aan het toggle-element.
+
+``` js
+		if (getMode && getMode === 'dark') {
+			body?.classList.add('dark');
+			toggle?.classList.add('active');
+		}
+```
+
+Er wordt een click event listener toegevoegd aan het toggle-element. Wanneer erop wordt geklikt, wordt de klasse "dark" aan het body-element toegevoegd of verwijderd, afhankelijk van de huidige staat. Ook wordt de modus ('mode') in de lokale opslag bijgewerkt naar "dark" of "light", afhankelijk van de huidige staat van het thema.
+
+``` js
+		toggle.addEventListener('click', () => {
+			body.classList.toggle('dark');
+
+			localStorage.setItem('mode', 'dark');
+			if (!body.classList.contains('dark')) {
+				return localStorage.setItem('mode', 'light');
+			}
+		});
+
+```
+
+Een tweede click event listener wordt toegevoegd aan het toggle-element. Wanneer erop wordt geklikt, wordt de klasse "active" aan het toggle-element toegevoegd of verwijderd, afhankelijk van de huidige staat.
+
+``` js
+
+		toggle.addEventListener('click', () => toggle.classList.toggle('active'));
+
+```

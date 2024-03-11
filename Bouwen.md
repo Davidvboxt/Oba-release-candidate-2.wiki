@@ -103,3 +103,5 @@ Ik gebruik dit bij de zoekbalk, de pijltjes van de carrousels en de thema switch
 ```
 
 ## Thema switch
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/22a6903d-33ec-4f84-a779-7501575f6b4e)

@@ -1,4 +1,7 @@
 ## Carrousel
+
+Hier maak ik van de aantal carrousels die ik wil maken een Array. in de array geef ik de carrousels een id en classes. 
+
 ``` js
 	// Hier maak ik carrousels dat ik vervolgens loop uit een array
 	onMount(() => {
@@ -9,6 +12,9 @@
 			{ id: 4, selector: '#voorbeeld-4 .carrousel-a' }
 		];
 ```
+
+De carrousels stop ik vervolgens in een forEach. in de forEach geef ik de pijltjes die je naar de volgende foto stuurt de id van de carrousels mee. Dit zorgt ervoor dat als je op een pijltje klikt niet een andere carrousel activeer. 
+
 ``` js
 		// Loop through each slider
 		sliders.forEach((slider) => {
@@ -17,6 +23,9 @@
 			const el = document.querySelector(slider.selector);
 
 ```
+
+Hierin zeg ik dat wanneer je op het pijltje klikt dat de carrousel door de functie "scrollBy" naar links of naar rechts wordt geschoven.
+
 ``` js
 
 			// Add event listeners to prev and next buttons
@@ -30,6 +39,11 @@
 		});
 
 ```
+
+## Progressive enhancement
+
+Hierin vertel ik doormiddel van javascript dat als de onMout (javascript) niet werkt dat je een class moet toevoegen een een bepaalde component. Deze componenten zijn dus javascript gerichten componenten. De class zegt vervolgens dat het display none krijgt. Dit zorgt er dus voor dat als de javascript uit staat of niet werk al mijn componenten dat javascript gericht is onderwater gaat en niet gezien kan worden door de bezoeker. 
+
 ``` js
 
 		// PE Zet iets uit wanner Javascript niet werkt
@@ -43,5 +57,5 @@
 		});
 	});
 ```
-``` js
+
 ## Thema switch

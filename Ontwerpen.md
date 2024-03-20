@@ -17,6 +17,7 @@ Voor dit concept heb ik de pijltjes onder de carrousel geplaatst. Dit komt niet 
 
 <img width="435" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/0f7b8be8-b9f5-4d1c-a115-601db7b58719">
 
+## Schets 2
 Hierin heb ik de carrousel ontworpen op de manier hoe ik het wil gaan bouwen. Hierbij heb ik de benodigheden voor javascript en css opgeschreven, zo weet ik wat ik allemaal in mijn code moet gebruiken. 
 
 Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.

@@ -1,4 +1,4 @@
-# Wat is er allemaal nodig voor release candidate 2?
+# Debriefing
 
 ## Testen op Bugs
 
@@ -81,9 +81,15 @@ Woensdag 21 februari (online): 12:00 - 12:15
 
 Donderdag 22ste (op kantoor): 14:00 - 17:00 
 
+# Week 8
 
+* Feedback dat overleg kan worden met de opdrachtgever: Leuke animatie, maar wat voegt het wolk icoontje toe. Overleg dit even met de opdrachtgever
 
-Bij Joost checken
+* Feedback dat overleg kan worden met de opdrachtgever: Vermijd het hamburger menu op desktop-versie
+
+* Wat kan er allemaal anders van wat ik gemaakt heb
+
+* Welke nieuwe applicaties kunnen er nog toe gevoegd worden? (open user story's in het projectboaerd gebruiken)
 
 
 

@@ -91,6 +91,7 @@ Donderdag 22ste (op kantoor): 14:00 - 17:00
 
 * Welke nieuwe applicaties kunnen er nog toe gevoegd worden? (open user story's in het projectboaerd gebruiken)
 
+* Een nieuwe design maken voor de header?
 
 
 

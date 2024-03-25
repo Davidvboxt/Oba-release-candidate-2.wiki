@@ -24,7 +24,7 @@ Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.
 
 <img width="835" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/8501ad25-8760-4ae2-bc78-d2e84e1a3624">
 
-## Nieuwe naviagtie
+## NIEUWE NAVIGATIE
 
 ### Insperatie
 

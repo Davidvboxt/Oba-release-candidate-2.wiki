@@ -30,10 +30,16 @@ Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.
 
 > 1. 
 
-![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/bc229774-7266-416e-a013-9bd65673ba7e)
+Hortizontaal
+De huidige hamburg kan gebruikt worden wanneer het mobile form wordt.
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/a7594f4b-dcc9-4573-b0a4-be01ba310e07)
+
+Link: https://www.youtube.com/watch?v=PwWHL3RyQgk
 
 > 2.
 
+* Verticaal
 * Transpirant
 * Als je hovert klapt die open
 * CSS only (PE)
@@ -44,10 +50,13 @@ Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
 
 > 3.
 
+* Verticaal
 * Toggle animatie die de menu uitklapt/inklapt
 * CSS only (PE)
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/d8b58b6e-a240-4bef-b4d6-5f4693024620)
+
+Link: https://www.youtube.com/watch?v=1TZjgQ0Osic&t=15s
 
 > 4.
 
@@ -56,5 +65,8 @@ Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
 * Toggle animatie die de menu uitklapt/inklapt
 * CSS only (PE)
 
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/c0056c97-2b3e-490d-89e1-6dd733877b85)
+
+Link: https://www.youtube.com/watch?v=V0O4pY2xX10
 
 

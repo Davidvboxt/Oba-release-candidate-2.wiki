@@ -53,11 +53,11 @@ Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
 
 * Verticaal
 * Toggle animatie die de menu uitklapt/inklapt
-* CSS only (PE)
+* Heeft de profiel avatar in de menu
 
-![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/d8b58b6e-a240-4bef-b4d6-5f4693024620)
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/ef8420c3-60e6-4151-84cd-8643d1d825e9)
 
-Link: https://www.youtube.com/watch?v=1TZjgQ0Osic&t=15s
+Link: https://amberhva.github.io/fix-the-flow-interactive-website/
 
 > ### 4.
 

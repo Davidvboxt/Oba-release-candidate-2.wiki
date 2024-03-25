@@ -1,4 +1,4 @@
-## Carousel
+## CARROUSEL
 
 ### Schets 1
 Voor de ontwerpface van de carousel heb ik paar concepten gemaakt voor de plaatsing van de pijltjes. Dit heb ik gedaan met behulp van Figma. Uiteindelijk heb ik gekozen voor concept 1.

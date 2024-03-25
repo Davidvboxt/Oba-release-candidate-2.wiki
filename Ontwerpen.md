@@ -58,7 +58,7 @@ Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
 
 Link: https://www.youtube.com/watch?v=1TZjgQ0Osic&t=15s
 
->> ### 4.
+> ### 4.
 
 * Verticaal
 * Heeft een fade in animatie 

@@ -32,6 +32,7 @@ Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.
 
 * Hortizontaal
 * De huidige hamburg kan gebruikt worden wanneer het mobile form wordt.
+* De "contact" link kan veranderen naar "Log in/log uit"
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/a7594f4b-dcc9-4573-b0a4-be01ba310e07)
 

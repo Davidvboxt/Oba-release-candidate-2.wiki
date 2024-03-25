@@ -23,3 +23,38 @@ Hierin heb ik de carrousel ontworpen op de manier hoe ik het wil gaan bouwen. Hi
 Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.
 
 <img width="835" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/8501ad25-8760-4ae2-bc78-d2e84e1a3624">
+
+## Nieuwe naviagtie
+
+### Insperatie
+
+> 1. 
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/bc229774-7266-416e-a013-9bd65673ba7e)
+
+> 2.
+
+* Transpirant
+* Als je hovert klapt die open
+* CSS only (PE)
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/105cfb87-a156-492d-9d01-8effdb040ee5)
+
+Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
+
+> 3.
+
+* Toggle animatie die de menu uitklapt/inklapt
+* CSS only (PE)
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/d8b58b6e-a240-4bef-b4d6-5f4693024620)
+
+> 4.
+
+* Verticaal
+* Heeft een fade in animatie 
+* Toggle animatie die de menu uitklapt/inklapt
+* CSS only (PE)
+
+
+

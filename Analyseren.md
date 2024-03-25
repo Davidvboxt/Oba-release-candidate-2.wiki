@@ -2,6 +2,8 @@
 
 woensdag 4 uur en anders donderdag 4 uur.
 
+woesndag 11 tot 12 
+
 Api: https://zoeken.oba.nl/api/v1/search/?q=special:all%20boeken&facet=pubyear(2019)&authorization=dc0e2f073c03758140452044906bc818&refine=true&output=json
 
 Om te beginnen met dit project moet ik eerst het project opzetten. Dit doe ik doormiddel van stappen.

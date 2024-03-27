@@ -76,3 +76,5 @@ Hier toon ik verschillende opties voor de delen in het nieuwe navigatie menu; Su
 
 ![mono card navigatie menu](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/f67e302e-9a03-4f60-bc65-83f08317cfb5)
 
+Insperatie humburg: https://codepen.io/RRoberts/pen/ZBYaJr
+

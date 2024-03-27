@@ -74,6 +74,5 @@ Link: https://www.youtube.com/watch?v=V0O4pY2xX10
 
 Hier toon ik verschillende opties voor de delen in het nieuwe navigatie menu; Sub titel, Hamburg, Layout en wanneer de humburger open is. 
 
-![mono card navigatie menu](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/f792755b-2731-4dab-b0c3-19bfdbe50ae0)
-
+![mono card navigatie menu](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/f67e302e-9a03-4f60-bc65-83f08317cfb5)
 

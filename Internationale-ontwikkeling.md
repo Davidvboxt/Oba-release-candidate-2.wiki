@@ -1,3 +1,9 @@
+## Daily dev
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/3d7ccf02-4630-452e-9656-869f77b3fdaa)
+
+Link: https://app.daily.dev/
+
 ## Projectboard
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/436a843a-daa9-46ba-a696-159613883f0f)

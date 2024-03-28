@@ -20,7 +20,7 @@ Link: https://www.youtube.com/watch?v=nEeJ7VOVwdw
 
 Link: https://designlab.com/figma-101-course/introduction-to-figma
 
-Short cuts
+### Short cuts
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/3ea6b611-bc13-4fae-ad0e-3e062f88c6eb)
 

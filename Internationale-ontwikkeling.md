@@ -4,8 +4,10 @@
 
 Link: https://app.daily.dev/
 
+### 3 Cool VS Code Extensions
 
 Link: https://app.daily.dev/posts/fQ8GZx3xR
+
 ## Projectboard
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/436a843a-daa9-46ba-a696-159613883f0f)

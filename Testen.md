@@ -18,7 +18,7 @@ Er wordt gezegd dat een div niet in een label element past. Alleen als ik kijk n
 
 Omdat de form waar ze hierover hebben statisch is en geen functie heeft is het niet belangrijk om een action mee te geven met de form element.
 
-4. 
+> ### 4 
 <img width="656" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/60f807cb-6e5e-42e6-bea4-cad27ae5559c">
 
 De validator vind het niet fijn als je een procent breedte meegeef in de img element. Daarom heb ik de img een class gegeven en daar de width styling meegegeven.

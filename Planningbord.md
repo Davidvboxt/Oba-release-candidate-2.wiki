@@ -53,3 +53,10 @@ Week 18 planning
 - Woensdag: Teamproject
 - Donderdag: Individueel
 - Vrijdag: Individueel
+
+Week 19 planning
+- Maandag: Teamproject
+- Dinsdag: Teamproject
+- Woensdag: Teamproject
+- Donderdag: Individueel
+- Vrijdag: Individueel

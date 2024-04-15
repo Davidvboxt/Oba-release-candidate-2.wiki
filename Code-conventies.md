@@ -1,1 +1,8 @@
-dd
+- Custom properties gebruiken
+- Goede code structuur aanhouden
+- Progressive enhancement gebruiken
+- De website toegankelijk maken
+- Comments ter verduidelijking van de code
+- Gitmoji gebruiken
+- Mobile first werken
+- CSS volgorde zelfde als de HTML

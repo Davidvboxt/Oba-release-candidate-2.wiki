@@ -46,6 +46,11 @@ Om de website live te zetten heb ik netlify gebruikt. Om de api keys werkend te 
 
 Om de puntjes op de i te zetten check ik of de website bugs heeft en responsive is. Ik ging elke pagina langs en kwam aantal dingen tegen:
 
+## Teamcanvas
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/fb4871ff-ccb0-444f-86e0-1fc70ba13401)
+
+
 ## A11Y project testen
 
 ### Inhoud

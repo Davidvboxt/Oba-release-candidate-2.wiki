@@ -1,4 +1,4 @@
-24-2
+> 24-2
 
 Dit moet er staan onder de gebruiker zijn profile card:
 * Wanneer er een boek te laat is

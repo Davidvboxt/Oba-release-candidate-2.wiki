@@ -1,11 +1,11 @@
 ## Verwachtingen
 > Verwachtingen voor een product presentatie
 
-Marco
+**Marco**
 1. Ik verwacht dat we beide in staat zijn duidelijk en overtuigend onze ontwerpkeuzes over te brengen aan de opdrachtgever.
 2. Ik verwacht dat we beide aandachtig luisteren naar de opdrachtgever en indien nodig ook doorvragen. Deze feedback noteren we dan ook.
 
-David
+**David**
 1. Wat ik gedaan heb, waarom en waar ik tegen aan liep
 2. De mening van de opdrachtgever voor de ontwerpkeuzes die ik heb ontworpen om zo goedkeurig te krijgen
 3. Hoelang ik met iets bezig ben / wanneer iets klaar is

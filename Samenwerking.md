@@ -2,6 +2,8 @@
 > Verwachtingen voor een product presentatie
 
 Marco
+1. Ik verwacht dat we beide in staat zijn duidelijk en overtuigend onze ontwerpkeuzes over te brengen aan de opdrachtgever.
+2. Ik verwacht dat we beide aandachtig luisteren naar de opdrachtgever en indien nodig ook doorvragen. Deze feedback noteren we dan ook.
 
 David
 

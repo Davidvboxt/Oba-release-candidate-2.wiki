@@ -1,3 +1,11 @@
+## Verwachtingen
+> Verwachtingen voor een product presentatie
+
+Marco
+
+David
+
+
 ## Kampvuur sessie 7-5
 > Hierin gaven we elkaar tips en tops
 

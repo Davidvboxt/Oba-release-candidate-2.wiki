@@ -7,4 +7,10 @@
 
 2. Ook heb ik een nieuwe component gemaakt voor de famillie overzicht. Hierin kan je de aantal leden van de famillie gebruikers zien en de gegevens van elke gebruiker aanpassen. 
 
-### Macro
+### Marco
+
+1. Ik heb de  vormgeving van de error pagina verbeterd. Nu staat er niet meer error 404 maar een wat natuurlijkere tekst voor de gebruiker met wat navigatie om eventueel terug te gaan naar de vorige pagina, een contactpagina of de homepage.
+
+2. Ik heb breadcrumbs gemaakt en deze in een component gezet die ik op alle pagina's heb gedaan. Zo kan de gebruiker makkelijk navigeren van pagina naar pagina en weten ze altijd waar ze vandaan kwamen.
+
+3. Ik heb een chatbot gemaakt die op de gebruiker reageert op basis van een script.

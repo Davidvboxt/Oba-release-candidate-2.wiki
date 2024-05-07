@@ -1,3 +1,7 @@
+## Kampvuur sessie 7-5
+> Hierin gaven we elkaar tips en tops
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/1bf32bf1-a4ae-451c-bb1e-17ddfb364402)
 ## Stand-up 8-5
 > Voorbereiding voor de stand-up met de opdrachtgever
 
@@ -14,3 +18,5 @@
 2. Ik heb breadcrumbs gemaakt en deze in een component gezet die ik op alle pagina's heb gedaan. Zo kan de gebruiker makkelijk navigeren van pagina naar pagina en weten ze altijd waar ze vandaan kwamen.
 
 3. Ik heb een chatbot gemaakt die op de gebruiker reageert op basis van een script.
+
+

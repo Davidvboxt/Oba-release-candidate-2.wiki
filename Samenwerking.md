@@ -2,6 +2,9 @@
 > Hierin gaven we elkaar tips en tops
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/1bf32bf1-a4ae-451c-bb1e-17ddfb364402)
+
+Link: https://miro.com/app/board/uXjVPEcxoJ8=/
+
 ## Stand-up 8-5
 > Voorbereiding voor de stand-up met de opdrachtgever
 

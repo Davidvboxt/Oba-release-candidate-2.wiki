@@ -28,7 +28,7 @@ Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.
 
 ### Insperatie
 
-> ### 1. 
+> 1.
 
 * Hortizontaal
 * De huidige hamburg kan gebruikt worden wanneer het mobile form wordt.
@@ -38,7 +38,7 @@ Dit ontwerp is gebruikelijk voor zowel desktop als mobile form.
 
 Link: https://www.youtube.com/watch?v=PwWHL3RyQgk
 
-> ### 2.
+> 2.
 
 * Verticaal
 * Transpirant
@@ -49,7 +49,7 @@ Link: https://www.youtube.com/watch?v=PwWHL3RyQgk
 
 Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
 
-> ### 3.
+> 3.
 
 * Verticaal
 * Toggle animatie die de menu uitklapt/inklapt
@@ -59,7 +59,7 @@ Link: https://www.youtube.com/watch?v=P1RwfxvQKQM
 
 Link: https://amberhva.github.io/fix-the-flow-interactive-website/
 
-> ### 4.
+> 4.
 
 * Verticaal
 * Heeft een fade in animatie 

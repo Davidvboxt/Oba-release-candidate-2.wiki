@@ -1,6 +1,5 @@
 ## Code conventies 
-
-Om het samenwerken makkelijker te maken, gebruiken we code conventies. Zo komt onze code goed overeen.
+> Om het samenwerken makkelijker te maken, gebruiken we code conventies. Zo komt onze code goed overeen.
 
 - Custom properties gebruiken
 - Goede code structuur aanhouden

@@ -1,3 +1,25 @@
+## Projectboard
+Na een klassikaal gesprek met Joost over pull request zijn we er achter gekomen dat de taken in ons projectboard te groot waren voor het dagelijks afmaken van taken. We veranderen dit door concrete afspraken te maken over onder anderen wat betreft de tijd die poker punten innemen en een heroverweging van onze MoScoW taakverdeling. Zo kunnen we beter op een lijn zijn bij het maken van nieuwe, en het sluiten van bestaande issues.
+
+### Poker
+> Hoeveel tijd vinden wij dat elke poker score kost?
+
+1 = 15 min
+3 = 1 uur
+5 = 2 uur
+8 = 4 uur
+13 = 8 uur
+21 = 24 uur
+
+### Moscow
+> Wanneer vinden wij dat het een must have, should have of could have is?
+
+Must have = Dit zijn de taken die absoluut noodzakelijk zijn. Zonder deze taken werkt de website niet zoals verwacht.
+
+Should have = Dit zijn de taken die we van de opdrachtgever krijgen. Hij wil deze graag in zijn website hebben en dus zouden we deze erin moeten hebben.
+
+Could have = Dit zijn de overige taken. Deze taken zijn niet noodzakelijk en er wordt niet specifiek om deze taken gevraagd maar we zouden we toe kunnen voegen indien er tijd voor vrijkomt.
+
 ## Code conventies 
 > Om het samenwerken makkelijker te maken, gebruiken we code conventies. Zo komt onze code goed overeen.
 

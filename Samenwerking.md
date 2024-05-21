@@ -43,11 +43,6 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 ### Marco
 
-1. Ik heb de  vormgeving van de error pagina verbeterd. Nu staat er niet meer error 404 maar een wat natuurlijkere tekst voor de gebruiker met wat navigatie om eventueel terug te gaan naar de vorige pagina, een contactpagina of de homepage.
-
-2. Ik heb breadcrumbs gemaakt en deze in een component gezet die ik op alle pagina's heb gedaan. Zo kan de gebruiker makkelijk navigeren van pagina naar pagina en weten ze altijd waar ze vandaan kwamen.
-
-3. Ik heb een chatbot gemaakt die op de gebruiker reageert op basis van een script.
 
 ## Stand-up 8-5
 > Voorbereiding voor de stand-up met de opdrachtgever

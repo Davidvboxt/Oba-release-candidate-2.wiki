@@ -91,7 +91,7 @@ gebruik camelCase voor de naamgeving van bindings (variables & function declarat
 ## Kampvuur sessie 7-5
 > Hierin gaven we elkaar tips en tops
 
-![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/1bf32bf1-a4ae-451c-bb1e-17ddfb364402)
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/ae518598-cf54-4553-a548-83504e63d84f)
 
 Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 

@@ -12,6 +12,40 @@
 - ESLint
 Om met javascript fouten snel te vinden, gebruiken we ESLint. Deze extentie geeft errors aan en highlight de code waar het misdreigd te gaan. Ook wijst die door naar ESLint's eigen documentatie voor verdere informatie.
 
+## Code conventies #2
+> Na een uitleg van Joost over het belang van code conventies hebben we besloten opnieuw te kijken naar onze code conventies. We hebben deze hierdoor kunnen veranderen en verbeteren.
+
+### Algemeen
+- Gebruik betekenisvolle namen voor classes, id's, variables en function namen.
+- Gebruik altijd Engels in naamgeving!
+### HTML
+- Gebruik gestructureerde en semantische HTML
+- Nest content niet onnodig diep. Voorkom te diepe nesting van section elementen en daarmee gepaarde heading levels. Link waar nodig liever naar een 
+  andere url met meer informatie
+- Maak gebruik van ingebouwde features van HTML (bijvoorbeeld de krachtige form validation van formulier elementen)
+### CSS
+- Zorg voor logische secties in je stylesheet
+- Werk van generiek naar specifiek
+- Maak zoveel mogelijk gebruik van de [cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade) en [inheritance](https://developer.mozilla.org/en-US/docs/Web/CSS/Inheritance), en gebruik utility classes om onnodig herhaling van code te voorkomen (DRY)
+- Maak slim gebruik van [custom properties](https://techhub.iodigital.com/articles/going-beyond-constants-with-custom-properties) voor nettere code
+- Gebruik kebab-case voor de naamgeving van classes en id's
+
+### JavaScript
+Gebruik een vaste indeling van code per [scope](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/README.md) en maak daarbij gebruik van het JavaScript principe [hoisting](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/scope-closures/ch5.md#when-can-i-use-a-variable):
+```
+// 1. declare all variables for the specific scope
+
+
+
+// 2. all code logic
+
+
+
+// 3. function declarations 
+```
+
+gebruik camelCase voor de naamgeving van bindings (variables & function declarations)
+
 ## Verwachtingen
 > Verwachtingen voor een product presentatie
 
@@ -43,6 +77,11 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 ### Marco
 
+1. Ik ben nieuw bij deze opdrachtgever omdat ik net van CMD kom dus ik ga dit laten weten aan de opdrachtgever zodat hij weet wat hij misschien wat minder van me kan verwachten deze eerste week.
+
+2. Ik heb een error pagina toegevoegd voor domeinen die niet bestaan.
+
+3. Op de homepagina heb ik een tekst toegevoegd voor als er geen resultaten gevonden kunnen worden bij het zoekveld.
 
 ## Stand-up 8-5
 > Voorbereiding voor de stand-up met de opdrachtgever

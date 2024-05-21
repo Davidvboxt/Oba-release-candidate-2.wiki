@@ -64,4 +64,4 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 2. De breadcrumbs geven nu een max van de laatste drie pagina's weer zodat het niet de hele pagina inneemt. Dit is aangegeven met punten zodat de gebruiker weet dat er eigenlijk meer zijn.
 
-3. Ik heb nog nite kunnen werken aan de leeslijst ik ga dit later oppakken.
+3. Ik heb nog niet kunnen werken aan de leeslijst ik ga dit later oppakken.

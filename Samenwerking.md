@@ -57,6 +57,7 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 ### David
 
+1. Ik heb een animatie gemaakt in de familie component die een formulier uiklapt waar al de gegevens van de gebruiker in staat. Nu heb je de mogelijkheid om de gegevens van de gebruiker aan te passen. De animatie heb ik gemaakt via een popover wat super PE is.
 
 ### Marco
 

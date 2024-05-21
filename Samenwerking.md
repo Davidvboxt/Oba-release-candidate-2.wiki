@@ -27,13 +27,27 @@ Om met javascript fouten snel te vinden, gebruiken we ESLint. Deze extentie geef
 3. Hoelang ik met iets bezig ben / wanneer iets klaar is
 4. Knelpunten verwoorden en welke probleem ik daarvoor bedacht heb
 
-
 ## Kampvuur sessie 7-5
 > Hierin gaven we elkaar tips en tops
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/1bf32bf1-a4ae-451c-bb1e-17ddfb364402)
 
 Link: https://miro.com/app/board/uXjVPEcxoJ8=/
+
+## Stand-up 24-4
+> Voorbereiding voor de stand-up met de opdrachtgever
+
+### David
+
+1. Ik heb een design ontworpen voor de familie component layout. Hierin wil ik laten zien wat mijn idee is voor een layout en wil ik goedkeuring vragen aan de opdrachtgever zodat ik weet wat hij allemaal precies wilt in dit component. De design laat de volgende kenmerken zien: profiel foto, aantal gereserveerde boeken, aantal boeken te laat, aantal openstaande boetes en altijd geplande activiteiten.
+
+### Marco
+
+1. Ik heb de  vormgeving van de error pagina verbeterd. Nu staat er niet meer error 404 maar een wat natuurlijkere tekst voor de gebruiker met wat navigatie om eventueel terug te gaan naar de vorige pagina, een contactpagina of de homepage.
+
+2. Ik heb breadcrumbs gemaakt en deze in een component gezet die ik op alle pagina's heb gedaan. Zo kan de gebruiker makkelijk navigeren van pagina naar pagina en weten ze altijd waar ze vandaan kwamen.
+
+3. Ik heb een chatbot gemaakt die op de gebruiker reageert op basis van een script.
 
 ## Stand-up 8-5
 > Voorbereiding voor de stand-up met de opdrachtgever

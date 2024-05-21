@@ -52,4 +52,16 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 3. Ik heb een chatbot gemaakt die op de gebruiker reageert op basis van een script.
 
+## Stand-up 21-5
+> Voorbereiding voor de stand-up met de opdrachtgever
 
+### David
+
+
+### Marco
+
+1. Ik heb ervoor gezorgd dat de breadcrumbs ook laten zien van welke pagina je komt als je bijvoorbeeld vanuit leeslijst naar uitleningen gaat. Voorheen zag je het alleen als je vanuit home naar een andere pagina ging.
+
+2. De breadcrumbs geven nu een max van de laatste drie pagina's weer zodat het niet de hele pagina inneemt. Dit is aangegeven met punten zodat de gebruiker weet dat er eigenlijk meer zijn.
+
+3. Ik heb nog nite kunnen werken aan de leeslijst ik ga dit later oppakken.

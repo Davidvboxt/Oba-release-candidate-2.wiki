@@ -14,3 +14,4 @@ Dit moet er staan onder de gebruiker zijn profile card:
 * Familie component: Als admin kan je het adress van elke gebruiken tegelijk kunnen veranderen.
 * Reserveringen: Een overzicht van de werkplek die je gereserveerd hebt.
 * Werkplek: overzicht van de vestigingen uit hygraph > formulier voor het reserveren van een werkplek > overizchtpagina van de vestigingen met een bevestiging bericht dat het gelukt is.
+* Je kan krijgt een overzicht van data als je op de grijze button klikt

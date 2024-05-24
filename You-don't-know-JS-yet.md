@@ -1,6 +1,3 @@
-[11:51] Danique de Jong
-
-
 # You don't know JS yet
 
 > 23/05

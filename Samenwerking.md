@@ -95,6 +95,8 @@ gebruik camelCase voor de naamgeving van bindings (variables & function declarat
 
 Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
+## Stand-ups
+
 ## Stand-up 24-4
 > Voorbereiding voor de stand-up met de opdrachtgever
 

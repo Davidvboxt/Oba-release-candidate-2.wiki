@@ -58,6 +58,5 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 - Duidelijk overzicht van de verschillende vestigingen
 
 ### Badr
-
-**Tips: **
+**Tips:**
 - Ik vond het niet duidelijk in de navigatie waar je een werkplek kon reserveren: misschien het kopje "werkplek", "reserveer werkplek" maken

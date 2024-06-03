@@ -34,3 +34,11 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 > 
 
 <img width="554" alt="image" src="https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/b94ffad1-06ae-4081-aaf9-7984c4de7fe1">
+
+## User test werkplek reserveren
+
+Secanrio: Als bezoeker wil je een werkplek reserveren bij de OBA vestiging in Oosterdok om te kunnen studeren. 
+
+Tips:
+
+Tops:

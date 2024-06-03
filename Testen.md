@@ -39,6 +39,10 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 
 **Scenario:** Als bezoeker wil je een werkplek reserveren bij de OBA vestiging in Oosterdok om te kunnen studeren. 
 
-**Tips:**
+### Rayan 
+**Tips:** 
+ - Verwarring bij de kleuren die te zien zijn op de plattegrond. 1 van de kleuren lijkt paars, maar daarvoor moet je blauw selecteren.  
 
 **Tops:**
+ - Mooie interface 
+ - Goed dat je een melding krijgt dat je reservering is gelukt

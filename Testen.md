@@ -37,8 +37,8 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 
 ## User test werkplek reserveren
 
-Secanrio: Als bezoeker wil je een werkplek reserveren bij de OBA vestiging in Oosterdok om te kunnen studeren. 
+**Scenario:** Als bezoeker wil je een werkplek reserveren bij de OBA vestiging in Oosterdok om te kunnen studeren. 
 
-Tips:
+**Tips:**
 
-Tops:
+**Tops:**

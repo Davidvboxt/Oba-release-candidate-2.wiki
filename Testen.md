@@ -56,3 +56,8 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 - Duidelijke navigatie via het hamburgermenu naar je doel
 - Feedback van formulier helpt met de status weergeven
 - Duidelijk overzicht van de verschillende vestigingen
+
+### Badr
+
+**Tips: **
+- Ik vond het niet duidelijk in de navigatie waar je een werkplek kon reserveren: misschien het kopje "werkplek", "reserveer werkplek" maken

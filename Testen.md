@@ -46,3 +46,13 @@ Er hoeft geen aandacht worden bestaat aan de light house test. De performance en
 **Tops:**
  - Mooie interface 
  - Goed dat je een melding krijgt dat je reservering is gelukt
+
+### Mokhtar
+**Tips:** 
+- De pagina waar je een werkplek kan reserveren was niet te vinden in de footer
+- Misschien zou het handig zijn om ook in het formulier te zeggen hoeveel studeer plekken er nog over zijn
+
+**Tops:** 
+- Duidelijke navigatie via het hamburgermenu naar je doel
+- Feedback van formulier helpt met de status weergeven
+- Duidelijk overzicht van de verschillende vestigingen

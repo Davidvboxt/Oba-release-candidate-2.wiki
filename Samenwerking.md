@@ -149,7 +149,7 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 ### David
 
-1. 
+1. Ik heb een morpological cart gemaakt voor de component waar je een werkplek kan reserveren. Hiermee ga ik laten zien wat voor ideeen ik allemaal heb voor dit component en wat de opdrachtgever hier allemaal over vindt. Ook heb ik al de component gebouwd waarin je een overzicht ziet van alle oba vestigingen.
 
 ### Marco
 
@@ -160,7 +160,7 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 
 ### David
 
-1. 
+1. Vandaag ga ik de component laten zien waarin je een werkplek kan reserveren. In dit overzicht zie je de gegevens van de vestiging, een plattegrond en een formulier waarin je de werkplek kan reserveren. Het formulier is PE en heeft een leuke loading animatie. Ook krijg je een bevestigings medling als het gelukt is met reserveren.
 
 ### Marco
 

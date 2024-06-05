@@ -154,3 +154,16 @@ Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 ### Marco
 
 1. Ik heb een uitgebreide morphological chart gemaakt waarin ik verschillende ontwerpen laat zien voor de leeslijst. Ik ga deze aan de opdrachtgever presenteren.
+
+## Stand-up 06-05
+> Voorbereiding voor de stand-up met de opdrachtgever
+
+### David
+
+1. 
+
+### Marco
+
+1. Ik heb een herdesign gemaakt van de boeken kaartjes. Ik heb hiervoor gebruik gemaakt van het gekozen ontwerp uit de morphological chart van vorige week. Ik heb hier een mooie animatie aan toegevoegd om het gebruiksvriendelijk te maken. Ook heb ik progressive disclosure hieraan toegevoegd door de titels alleen volledig te laten zien on hover indien ze niet passen.
+
+

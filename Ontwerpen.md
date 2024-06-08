@@ -70,6 +70,12 @@ Link: https://amberhva.github.io/fix-the-flow-interactive-website/
 
 Link: https://www.youtube.com/watch?v=V0O4pY2xX10
 
+### Familie overzicht
+> Tijdens de meeting met de opdrachtgever gevraagd naar de informatie voor de familie overzicht componenten, tijdens deze meeting heb ik zijn ideeen geschets in paint om een duidelijk beeld te geven van hoe het product er dan eruit zou komen te zien.
+
+![Afbeelding van WhatsApp op 2024-06-08 om 15 54 19_cd0fab06](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/0bbc8f4e-51bf-4a42-a0dd-289acfe0545a)
+
+
 ### MORFOLOGISCHE KAART
 > Hier toon ik verschillende opties voor de delen in het nieuwe navigatie menu; Sub titel, Hamburg, Layout en wanneer de humburger open is. 
 

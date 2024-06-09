@@ -88,7 +88,7 @@ gebruik camelCase voor de naamgeving van bindings (variables & function declarat
 3. Hoelang ik met iets bezig ben / wanneer iets klaar is
 4. Knelpunten verwoorden en welke probleem ik daarvoor bedacht heb
 
-## Kampvuur sessie
+## Kampvuur sessies
 > Hierin gaven we elkaar tips en tops en reflecteerde we
 
 ### Sessie 1

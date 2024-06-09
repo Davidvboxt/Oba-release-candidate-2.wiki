@@ -164,3 +164,9 @@ Hier vertel ik dat de class "dark" die kleuren in de thema van de website verand
 	--primary-accent-color-btn: #000000;
 }
 ```
+
+## View Transision API
+
+## Loading animatie 
+
+## Popover attribute

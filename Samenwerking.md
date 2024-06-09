@@ -25,7 +25,8 @@ Na een klassikaal gesprek met Joost over pull request zijn we er achter gekomen 
 
 **Could have** = Dit zijn de overige taken. Deze taken zijn niet noodzakelijk en er wordt niet specifiek om deze taken gevraagd maar we zouden we toe kunnen voegen indien er tijd voor vrijkomt.
 
-## Code conventies 
+## Code conventies
+## Code conventies #1
 > Om het samenwerken makkelijker te maken, gebruiken we code conventies. Zo komt onze code goed overeen.
 
 - Custom properties gebruiken

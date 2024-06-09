@@ -4,17 +4,17 @@ Na een klassikaal gesprek met Joost over pull request zijn we er achter gekomen 
 ### Poker
 > Hoeveel tijd vinden wij dat elk poker punt kost?
 
-**1** = 15 min
+**1 pokerpunt** = 15 min werk
 
-**3** = 1 uur
+**3 pokerpunt** = 1 uur werk
 
-**5** = 2 uur
+**5 pokerpunt** = 2 uur werk
 
-**8** = 4 uur
+**8 pokerpunt** = 4 uur werk
 
-**13** = 8 uur
+**13 pokerpunt** = 8 uur werk
 
-**21** = 24 uur
+**21 pokerpunt** = 24 uur
 
 ### Moscow
 > Wanneer vinden wij dat het een must have, should have of could have is?

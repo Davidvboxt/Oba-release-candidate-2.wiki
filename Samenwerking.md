@@ -14,7 +14,7 @@ Na een klassikaal gesprek met Joost over pull request zijn we er achter gekomen 
 
 **13 pokerpunt** = 8 uur werk
 
-**21 pokerpunt** = 24 uur
+**21 pokerpunt** = 24 uur werk
 
 ### Moscow
 > Wanneer vinden wij dat het een must have, should have of could have is?

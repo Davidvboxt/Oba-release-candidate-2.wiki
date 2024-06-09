@@ -95,9 +95,23 @@ gebruik camelCase voor de naamgeving van bindings (variables & function declarat
  
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/ae518598-cf54-4553-a548-83504e63d84f)
 
+### Reflectie Marco:
+De samenwerking gaat tot nu toe best goed. Ik vind David een goed teamlid en hij helpt altijd als ik hem om hulp vraag. Zelfs met niet OBA gerelateerde dingen.
+
+Aan het begin van deze opdracht was ik nog niet echt heel gemotiveerd om aan de OBA website te werken omdat ik veel liever iets wou maken van scratch en de OBA website al best ver is. Ik kijk er nu anders naar en heb de motivatie gevonden om hard te werken aan de OBA taken.
+
+Ik wil verder ontwikkelen door meer te gaan focussen op het volgen van best-practices. Ik heb gemerkt dat ik dingen maak op manieren die ik zelf niet kan beredeneren met de mentaliteit van "oh het werkt dus het is goed genoeg". Dit moet ik afleren en dit wil ik bereiken door veel strenger te letten op progressive enhancements, performance en responsive design, de best-practices.
+
 ### Sessie 2
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/61830362/bcfa3330-6628-4d79-a669-1778d5029a9c)
+
+### Reflectie Marco:
+De samenwerking gaat steeds beter. Het begon al erg goed maar ik voel me steeds meer thuis in dit team. David is ook een erg goed teamlid.
+
+Voorheen gaf ik aan motivatie problemen te ervaren maar ik ben nu veel meer betrokken met de OBA opdracht.
+
+Ook gaf ik vorige keer aan meer te willen focussen op best-practices als progressive enhancements, performance en responsive design en ik heb hier dus ook veel meer mee gedaan. Eerst merkte ik dat ik dingen maakte met de mentaliteit van "oh het werkt dus het is goed genoeg". Nu let ik meer op de details.
 
 Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 

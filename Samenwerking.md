@@ -89,7 +89,7 @@ gebruik camelCase voor de naamgeving van bindings (variables & function declarat
 4. Knelpunten verwoorden en welke probleem ik daarvoor bedacht heb
 
 ## Kampvuur sessies
-> Hierin gaven we elkaar tips en tops en reflecteerde we
+> Hierin gaven we elkaar tips en tops en reflecteerde we op onszelf en de samenwerking
 
 ### Sessie 1
  

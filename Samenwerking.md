@@ -89,9 +89,15 @@ gebruik camelCase voor de naamgeving van bindings (variables & function declarat
 4. Knelpunten verwoorden en welke probleem ik daarvoor bedacht heb
 
 ## Kampvuur sessie
-> Hierin gaven we elkaar tips en tops
+> Hierin gaven we elkaar tips en tops en reflecteerde we
 
+### Sessie 1
+ 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/ae518598-cf54-4553-a548-83504e63d84f)
+
+### Sessie 2
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/61830362/bcfa3330-6628-4d79-a669-1778d5029a9c)
 
 Link: https://miro.com/app/board/uXjVPEcxoJ8=/
 

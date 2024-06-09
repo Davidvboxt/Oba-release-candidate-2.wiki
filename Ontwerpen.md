@@ -84,3 +84,7 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 
 ## Werkplek reservering
 > Hier toon ik doormiddel van een morfologische kaart verschillende opties voor de delen in het nieuwe component waar je een werkplek kan reserveren bij een van de oba vestigingen.
+
+## Sitemap
+
+## Control flow

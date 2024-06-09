@@ -91,4 +91,4 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 
 ## Familie overzicht component
 
-### Morfologische card
+### Breakdown schets

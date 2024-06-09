@@ -101,7 +101,7 @@ De samenwerking gaat tot nu toe best goed. Ik vind David een goed teamlid en hij
 
 Aan het begin van deze opdracht was ik nog niet echt heel gemotiveerd om aan de OBA website te werken omdat ik veel liever iets wou maken van scratch en de OBA website al best ver is. Ik kijk er nu anders naar en heb de motivatie gevonden om hard te werken aan de OBA taken.
 
-Ik wil verder ontwikkelen door meer te gaan focussen op het volgen van best-practices. Ik heb gemerkt dat ik dingen maak op manieren die ik zelf niet kan beredeneren met de mentaliteit van "oh het werkt dus het is goed genoeg". Dit moet ik afleren en dit wil ik bereiken door veel strenger te letten op progressive enhancements, performance en responsive design, de best-practices.
+Ik wil verder ontwikkelen door meer te gaan focussen op het volgen van de 3 principes. Ik heb gemerkt dat ik dingen maak op manieren die ik zelf niet kan beredeneren met de mentaliteit van "oh het werkt dus het is goed genoeg". Dit moet ik afleren en dit wil ik bereiken door veel strenger te letten op progressive enhancements, performance en responsive design, de principes.
 
 ### Sessie 2
 

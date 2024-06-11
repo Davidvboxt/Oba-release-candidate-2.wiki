@@ -175,9 +175,7 @@ Hier vertel ik dat de class "dark" die kleuren in de thema van de website verand
 
 ## Vestigingen overzicht
 
-**CSS**
-
-![image](https://user-images.githubusercontent.com/112856021/236803860-d7c516d6-17b9-4ea3-a44b-ae5b76fcbebf.png)
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/980e0f21-9c24-4f33-83ec-5b96c097585e)
 
 vormgeven dat de overzichtspagina is ook belangerijk om te doen. Dit zorgt er namelijk voor dat de website voor de gebruiker prettiger is om naar te kijken. 
 

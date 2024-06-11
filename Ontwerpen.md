@@ -96,3 +96,6 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 ## Familie overzicht component
 
 ### Breakdown schets
+> Hierin maak ik een breakdownschets van de familie overzicht component waarin ik al de html elementen toon.
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/54df188f-c46b-493e-93a1-33affeb770c7)

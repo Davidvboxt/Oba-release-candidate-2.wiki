@@ -83,7 +83,11 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 ![Afbeelding van WhatsApp op 2024-06-08 om 15 54 19_cd0fab06](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/0bbc8f4e-51bf-4a42-a0dd-289acfe0545a)
 
 ## Werkplek reservering
+
+### Morfologische card
 > Hier toon ik doormiddel van een morfologische kaart verschillende opties voor de delen in het nieuwe component waar je een werkplek kan reserveren bij een van de oba vestigingen.
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/4b5ad787-249d-4547-a757-b1b5a3e5dee2)
 
 ## Sitemap
 

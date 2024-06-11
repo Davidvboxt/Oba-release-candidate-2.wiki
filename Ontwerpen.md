@@ -87,7 +87,7 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 ### Morfologische card
 > Hier toon ik doormiddel van een morfologische kaart verschillende opties voor de delen in het nieuwe component waar je een werkplek kan reserveren bij een van de oba vestigingen.
 
-![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/4b5ad787-249d-4547-a757-b1b5a3e5dee2)
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/d7effe58-af54-4e7b-8e18-c392eccd5dc3)
 
 ### Breakdown schets
 > Hierin maak ik een breakdownschets van de werkplek reservering component waarin ik al de html elementen toon.

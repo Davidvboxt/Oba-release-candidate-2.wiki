@@ -89,6 +89,11 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/4b5ad787-249d-4547-a757-b1b5a3e5dee2)
 
+### Breakdown schets
+> Hierin maak ik een breakdownschets van de werkplek reservering component waarin ik al de html elementen toon.
+
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/9901dc39-4d86-424f-9ed6-9b1d2f0caf53)
+
 ## Sitemap
 
 ## Control flow

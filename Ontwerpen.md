@@ -96,6 +96,8 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 
 ## Sitemap
 
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/df2b417f-a263-42ec-8f4a-224781773de7)
+
 ## Control flow
 
 ## Familie overzicht component

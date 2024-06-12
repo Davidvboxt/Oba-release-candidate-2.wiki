@@ -95,6 +95,7 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/9901dc39-4d86-424f-9ed6-9b1d2f0caf53)
 
 ## Sitemap
+> Deze sitemap schetst de structuur en werking van de werkplekreserverings- en uitleengeschiedenisfuncties binnen de applicatie, en hoe de gegevens worden verwerkt en opgehaald via de Hygraph API.
 
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/df2b417f-a263-42ec-8f4a-224781773de7)
 

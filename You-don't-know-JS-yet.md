@@ -1,5 +1,6 @@
 ## Week 1
 > 23/05
+
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/7bfbc4d5-e153-4e9f-a1f2-d85229d6b294)
 
 
@@ -23,6 +24,7 @@ Hoewel we dit niet gezamenlijk hebben besproken, vroeg ik me af wat het betekend
 
 ## Week 2
 > 30/05
+
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/f9d6757f-cadd-477b-bceb-8ecad9d376aa)
 
 We kwamen vandaag weer samen voor de tweede bijeenkomst van de Javascript-club. Nieuwe leden Ivar, Trisjan en Duneya deden ook mee. We gingen verder waar we vorige week gebleven waren. Deze week was wat technischer dan de vorige en dus wat moeilijker te begrijpen, maar door elkaar te helpen en dingen uit te leggen tijdens het lezen, hebben we het toch voor elkaar gekregen.

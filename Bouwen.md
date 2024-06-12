@@ -173,11 +173,14 @@ Hier vertel ik dat de class "dark" die kleuren in de thema van de website verand
 
 ## Werkplek reserveren formulier
 
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/8e1919eb-10a7-49d8-91a4-42f3651b600c)
+
+
 ``` js
 const formData = await request.formData();
 ```
 
-Verzamelen van formulierdata: De functie wacht (await) totdat de formData is opgehaald uit de request. Dit bevat alle gegevens die de gebruiker heeft ingevuld in het formulier.
+De functie wacht (await) totdat de formData is opgehaald uit de request. Dit bevat alle gegevens die de gebruiker heeft ingevuld in het formulier.
 
 ``` js
 let obaId = formData.get("obaId");
@@ -187,7 +190,7 @@ let werkplek = formData.get("werkplek");
 console.log(tijd)
 ``` 
 
-Ophalen van individuele waarden: De individuele formuliergegevens worden opgehaald en toegewezen aan variabelen (obaId, tijd, verdieping, werkplek). De tijd waarde wordt ook naar de console gelogd voor controle.
+De individuele formuliergegevens worden opgehaald en toegewezen aan variabelen (obaId, tijd, verdieping, werkplek). De tijd waarde wordt ook naar de console gelogd voor controle.
 Definiëren van de GraphQL mutatie:
 
 ``` js
@@ -203,7 +206,7 @@ mutation {
 `;
 ``` 
 
-Mutatie query: Een GraphQL mutatie query wordt als een string gedefinieerd. Deze query stuurt de formuliergegevens naar Hygraph om een nieuwe werkplekreservering aan te maken.
+Een GraphQL mutatie query wordt als een string gedefinieerd. Deze query stuurt de formuliergegevens naar Hygraph om een nieuwe werkplekreservering aan te maken.
 Instellen van het API endpoint en de headers:
 
 ``` js
@@ -216,7 +219,7 @@ const headers = {
 };
 ``` 
 
-API endpoint: Het endpoint voor de Hygraph API wordt ingesteld.
+Het endpoint voor de Hygraph API wordt ingesteld.
 Autorisatie token: Het autorisatietoken wordt opgehaald uit de omgevingsvariabelen (import.meta.env.VITE_HYGRAPH_KEY).
 Headers: De headers voor de HTTP-aanvraag worden ingesteld, waarbij de autorisatie wordt toegevoegd via het verkregen token.
 Uitvoeren van de GraphQL mutatie:
@@ -230,14 +233,14 @@ const postData = await graphqlRequest(
 );
 ```
 
-Mutatie uitvoeren: De functie graphqlRequest voert de GraphQL mutatie uit naar het ingestelde endpoint met de meegegeven headers. De respons van deze aanvraag wordt opgeslagen in de variabele postData.
+De functie graphqlRequest voert de GraphQL mutatie uit naar het ingestelde endpoint met de meegegeven headers. De respons van deze aanvraag wordt opgeslagen in de variabele postData.
 Retourneren van het resultaat:
 
 ``` js
 return { success: true, postData };
 ``` 
 
-Resultaat: De functie retourneert een object dat aangeeft dat de operatie succesvol was (success: true) en voegt de ontvangen data van de mutatie (postData) toe aan het resultaat.
+De functie retourneert een object dat aangeeft dat de operatie succesvol was (success: true) en voegt de ontvangen data van de mutatie (postData) toe aan het resultaat.
 
 ## Vestigingen overzicht
 

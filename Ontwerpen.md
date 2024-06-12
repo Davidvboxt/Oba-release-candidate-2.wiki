@@ -100,9 +100,9 @@ Insperatie hamburg: https://codepen.io/RRoberts/pen/ZBYaJr
 ![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/df2b417f-a263-42ec-8f4a-224781773de7)
 
 ## Control flow
+> Dit diagram toont de stappen die de code doorloopt vanaf het moment dat een gebruiker een formulier indient, tot het moment dat de reserveringsgegevens naar Hygraph worden gestuurd en een succesmelding wordt geretourneerd.
 
-![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/47e973f9-c9a6-4de8-a32a-cf857f53a65f)
-
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/8a99cf7a-5776-43a3-9591-5f9937129ccc)
 
 ## Familie overzicht component
 

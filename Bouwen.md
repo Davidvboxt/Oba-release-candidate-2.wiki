@@ -167,9 +167,30 @@ Hier vertel ik dat de class "dark" die kleuren in de thema van de website verand
 
 ## View Transision API
 
+Deze code zorgt ervoor dat wanneer iemand een formulier indient, de ingevulde gegevens (zoals obaId, tijd, verdieping en werkplek) worden verzameld en via een GraphQL mutatie naar de Hygraph API worden gestuurd om een nieuwe werkplekreservering aan te maken, waarbij de juiste API-endpoint en autorisatie headers worden ingesteld, en uiteindelijk wordt een succesmelding met de ontvangen data teruggegeven.
+
+``` js
+	onNavigate((navigation) => {
+		if (!document.startViewTransition) return;
+
+		return new Promise((resolve) => {
+			document.startViewTransition(async () => {
+				resolve();
+				await navigation.complete;
+			});
+		});
+	});
+```
+
 ## Loading animatie 
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/7423a0ad-4e62-442b-9943-7b211555d14b)
+
+Ik zorg ervoor dat de SVG-afbeelding altijd 100% van de hoogte en breedte van de container inneemt. Het definieert twee animaties: spin, die de SVG volledig rond laat draaien, en spin2, die het streepjespatroon van de cirkel in de SVG verandert terwijl het draait. De spin animatie roteert de SVG 360 graden, terwijl spin2 het patroon en de offset van de streepjes op de cirkel aanpast, waardoor een loading animatie ontstaat. 
 
 ## Popover attribute
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/7cd4459c-5642-4f94-bc76-f943111b9793)
+
+Het popovertarget attribuut in de <button> tag verwijst naar het element met het id my-popover, en zorgt ervoor dat wanneer op de knop wordt geklikt, de inhoud van het element my-popover verschijnt als een popover (een klein venster dat over de huidige pagina zweeft en informatie toont).
 
 ## Werkplek reserveren formulier
 

@@ -1,5 +1,6 @@
 ## Week 1
 > 23/05
+
 Vandaag was onze eerste clubbijeenkomst! Samen met Marco nieuwe leden Badr, Rayan en Danique bespraken we het boek. Auteur Kyle Simpson legt in het boek uit wat Javascript precies is en behandelt de basisprincipes. We lazen gezamenlijk door de hoofdstukken en hebben veel geleerd.
 
 ### Waarom heet het Javascript?
@@ -20,6 +21,7 @@ Hoewel we dit niet gezamenlijk hebben besproken, vroeg ik me af wat het betekend
 
 ## Week 2
 > 30/05
+
 We kwamen vandaag weer samen voor de tweede bijeenkomst van de Javascript-club. Nieuwe leden Ivar, Trisjan en Duneya deden ook mee. We gingen verder waar we vorige week gebleven waren. Deze week was wat technischer dan de vorige en dus wat moeilijker te begrijpen, maar door elkaar te helpen en dingen uit te leggen tijdens het lezen, hebben we het toch voor elkaar gekregen.
 
 ### Hoisting part 2

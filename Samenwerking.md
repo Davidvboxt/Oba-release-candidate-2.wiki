@@ -105,7 +105,7 @@ Ik wil verder ontwikkelen door meer te gaan focussen op het volgen van de 3 prin
 
 ### Sessie 2
 
-![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/61830362/bcfa3330-6628-4d79-a669-1778d5029a9c)
+![image](https://github.com/Davidvboxt/Oba-release-candidate-2/assets/112856021/f8101222-c7a5-44c6-8d4d-d56a73d4bf4d)
 
 ### Reflectie Marco:
 De samenwerking gaat steeds beter. Het begon al erg goed maar ik voel me steeds meer thuis in dit team. David is ook een erg goed teamlid.
